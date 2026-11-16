@@ -1,6 +1,6 @@
 # Matt Greathouse
 
-> The professional site and résumé of Matt Greathouse, a founding senior software engineer who builds AI agent systems and reliable full-stack products.
+> The professional site and résumé of Matt Greathouse, a senior software engineer who builds AI agent systems and reliable full-stack products.
 
 Matt Greathouse works across product engineering, LLM orchestration, browser automation, Kubernetes, cloud infrastructure, identity, and customer-facing software. The résumé is the most complete source for experience, skills, education, and contact information.
 
