@@ -167,7 +167,7 @@ nav a:hover::after, nav a:focus-visible::after { transform: scaleX(1); }
 .mobile-apps-menu { display: none; }
 
 @media (min-width: 921px) {
-  .desktop-navigation { grid-column: 2; grid-row: 1; }
+  .desktop-navigation { grid-column: 2; grid-row: 1; justify-content: flex-end; }
   .header-actions { grid-column: 3; grid-row: 1; }
 }
 

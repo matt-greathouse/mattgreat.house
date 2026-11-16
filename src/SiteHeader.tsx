@@ -49,8 +49,6 @@ function MobileAppsMenu() {
 }
 
 export function SiteHeader({ home = false }: { home?: boolean }) {
-  const root = home ? '' : '/'
-
   return (
     <>
       <a className="skip-link" href="#content">Skip to content</a>
@@ -60,8 +58,10 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
           <a className="wordmark" href={home ? '#top' : '/'} aria-label="mattgreat.house — Matt Greathouse, back to top">mattgreat.house</a>
           <div className="header-actions">
             <ExternalLink href={githubUrl}>GitHub</ExternalLink>
-            <a href="/resume/">Résumé</a>
-            <a href="/plain.html">Plain version</a>
+            {home && <>
+              <a href="/resume/">Résumé</a>
+              <a href="/plain.html">Plain version</a>
+            </>}
             <button className="theme-toggle" type="button" data-theme-toggle aria-label="Light mode. Switch to dark mode" aria-pressed="false">
               <span className="theme-icon-variant theme-icon-light"><ThemeIcon theme="light" /></span>
               <span className="theme-icon-variant theme-icon-dark"><ThemeIcon theme="dark" /></span>
@@ -76,28 +76,19 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
             <span className="menu-icon" aria-hidden="true"><span /></span>
           </summary>
           <div className="mobile-menu-panel">
-            <nav aria-label="Mobile navigation">
-              <a href={`${root}#overview`}>Overview</a>
-              <a href={`${root}#experience`}>Experience</a>
-              <a href={`${root}#skills`}>Skills</a>
-              <a href={`${root}#background`}>Background</a>
-              <a href="/resume/">Résumé</a>
-              <a href={`${root}#contact`}>Contact</a>
+            <nav aria-label="Apps">
               <MobileAppsMenu />
             </nav>
             <div className="mobile-menu-links">
               <ExternalLink href={githubUrl}>GitHub</ExternalLink>
+              {home && <>
               <a href="/resume/">Résumé</a>
               <a href="/plain.html">Plain version</a>
+              </>}
             </div>
           </div>
         </details>
         <nav className="desktop-navigation" aria-label="Primary navigation">
-          <a href={`${root}#overview`}>Overview</a>
-          <a href={`${root}#experience`}>Experience</a>
-          <a href={`${root}#skills`}>Skills</a>
-          <a href={`${root}#background`}>Background</a>
-          <a href={`${root}#contact`}>Contact</a>
           <AppsMenu />
         </nav>
       </header>
