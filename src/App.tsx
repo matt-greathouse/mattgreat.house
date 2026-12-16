@@ -46,7 +46,7 @@ export default function App() {
           <SectionHeading number="01" title="Professional overview" />
           <div className="section-content">
             <p className="section-lede" id="overview-title">A product-minded engineer who can own the work from an early concept through a dependable release.</p>
-            <p className="section-copy">At Gobii, I&apos;ve helped take an AI agent platform from early-stage to paying customers. As the second hire and founding engineer, I work across product development, reliability, customer support, and the systems behind the product.</p>
+            <p className="section-copy">I&apos;m a Senior Software Engineer at LMI Solutions. At Gobii, I helped take an AI agent platform from early-stage to paying customers as the second hire and founding engineer.</p>
             <ul className="strength-list" aria-label="Core strengths">
               <li><strong>Full-stack delivery</strong><span>Own product features, infrastructure, billing, observability, and operational reliability.</span></li>
               <li><strong>AI agent systems</strong><span>Ship LLM orchestration, tool calling, MCP, browser automation, and evaluation workflows.</span></li>
@@ -61,10 +61,16 @@ export default function App() {
             <p className="section-intro" id="experience-title">Roles where I&apos;ve combined product ownership, technical leadership, and hands-on engineering.</p>
             <div className="experience-list">
               <article className="experience-card">
-                <div className="experience-meta"><p>August 2025 — Present</p><p>Gobii</p></div>
+                <div className="experience-meta"><p>Current</p><p>LMI Solutions</p></div>
+                <div className="experience-details">
+                  <h3>Senior Software Engineer</h3>
+                </div>
+              </article>
+              <article className="experience-card">
+                <div className="experience-meta"><p>Joined August 2025</p><p>Gobii</p></div>
                 <div className="experience-details">
                   <h3>Senior Software Engineer <span>(Founding Engineer)</span></h3>
-                  <p>Building and operating a production AI agent platform that streamlines complex work for paying customers.</p>
+                  <p>Built and operated a production AI agent platform that streamlines complex work for paying customers.</p>
                   <ul>
                     <li>Developed and shipped LLM orchestration, tool calling, MCP, and browser automation capabilities, taking the platform from early-stage to production with paying customers in 12 months.</li>
                     <li>Operated the full stack: Kubernetes on GCP, Postgres and Neon, SQLite for agent memory, Stripe billing, and OpenTelemetry observability.</li>
