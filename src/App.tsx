@@ -123,7 +123,10 @@ export default function App() {
                 <h3>Will Bonde</h3>
                 <p>Engineer / builder</p>
               </div>
-              <ExternalLink className="recommendation-link" href="https://willbonde.com/">Visit willbonde.com</ExternalLink>
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <ExternalLink className="recommendation-link" href="https://willbonde.com/">Visit willbonde.com</ExternalLink>
+                <ExternalLink className="recommendation-link" href="https://decisionterrain.com/">Decision Terrain</ExternalLink>
+              </div>
             </div>
           </div>
         </section>
